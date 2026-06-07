@@ -1,0 +1,220 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\sulta\\OneDrive\\Desktop\\Task\\Testsolidity-main2\\Testsolidity-main\\contracts\\IDividends.sol": {
+      "lastModificationDate": 1780813769354,
+      "contentHash": "ce8b437f75743620267b44aaeda4f320",
+      "sourceName": "contracts/IDividends.sol",
+      "solcConfig": {
+        "version": "0.7.0",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.7.0"
+      ],
+      "artifacts": [
+        "IDividends"
+      ]
+    },
+    "C:\\Users\\sulta\\OneDrive\\Desktop\\Task\\Testsolidity-main2\\Testsolidity-main\\contracts\\Token.sol": {
+      "lastModificationDate": 1780816874262,
+      "contentHash": "552261512c63c0b2d74764b55cbfe7e5",
+      "sourceName": "contracts/Token.sol",
+      "solcConfig": {
+        "version": "0.7.0",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IERC20.sol",
+        "./IMintableToken.sol",
+        "./IDividends.sol",
+        "./SafeMath.sol"
+      ],
+      "versionPragmas": [
+        "0.7.0"
+      ],
+      "artifacts": [
+        "Token"
+      ]
+    },
+    "C:\\Users\\sulta\\OneDrive\\Desktop\\Task\\Testsolidity-main2\\Testsolidity-main\\contracts\\IMintableToken.sol": {
+      "lastModificationDate": 1780813782830,
+      "contentHash": "c3ebe36555756527093096d4c30d1190",
+      "sourceName": "contracts/IMintableToken.sol",
+      "solcConfig": {
+        "version": "0.7.0",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.7.0"
+      ],
+      "artifacts": [
+        "IMintableToken"
+      ]
+    },
+    "C:\\Users\\sulta\\OneDrive\\Desktop\\Task\\Testsolidity-main2\\Testsolidity-main\\contracts\\IERC20.sol": {
+      "lastModificationDate": 1780813777057,
+      "contentHash": "2e87446930a547cd169c9dced891a0eb",
+      "sourceName": "contracts/IERC20.sol",
+      "solcConfig": {
+        "version": "0.7.0",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.7.0"
+      ],
+      "artifacts": [
+        "IERC20"
+      ]
+    },
+    "C:\\Users\\sulta\\OneDrive\\Desktop\\Task\\Testsolidity-main2\\Testsolidity-main\\contracts\\SafeMath.sol": {
+      "lastModificationDate": 1780813794302,
+      "contentHash": "2509fd8624eb565d8210d049decd1a30",
+      "sourceName": "contracts/SafeMath.sol",
+      "solcConfig": {
+        "version": "0.7.0",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.7.0"
+      ],
+      "artifacts": [
+        "SafeMath"
+      ]
+    },
+    "C:\\Users\\sulta\\OneDrive\\Desktop\\Task\\Testsolidity-main2\\Testsolidity-main\\contracts\\Migrations.sol": {
+      "lastModificationDate": 1780813928337,
+      "contentHash": "caa07bf707a25e3851208b15f4e0372c",
+      "sourceName": "contracts/Migrations.sol",
+      "solcConfig": {
+        "version": "0.7.0",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.7.0"
+      ],
+      "artifacts": [
+        "Migrations"
+      ]
+    }
+  }
+}
